@@ -1,4 +1,7 @@
 package com.weg.mercado.dto.response;
 
-public class CategoriaResponseDto {
-}
+public record CategoriaResponseDto (
+
+        long id,
+        String nome
+) {}
